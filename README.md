@@ -1,23 +1,20 @@
-# Lesson 15 — Browser Use
+# Browser Use
 
-This lesson demonstrates AI-powered browser automation using [Browser-Use](https://docs.browser-use.com/) + Playwright + Azure OpenAI.
+AI-powered browser automation using [Browser-Use](https://docs.browser-use.com/) + Playwright + Azure OpenAI.
 
 ## What's Included
 
 | File | Description |
 |------|-------------|
-| `15-browser-user.ipynb` | Guided notebook — finds the cheapest Airbnb in Stockholm |
 | `browser_agent_repl.py` | Interactive REPL — send any task to a browser agent |
-
-## Interactive Browser Agent REPL
 
 A general-purpose browser agent you can talk to. It launches a real Chrome browser and accepts natural language tasks in a loop.
 
 ### Quick Start
 
 ```bash
-# 1. Install dependencies (from repo root)
-pip install browser-use langchain-openai playwright python-dotenv httpx
+# 1. Install dependencies
+pip install -r requirements.txt
 playwright install chromium
 
 # 2. Set environment variables in .env
@@ -27,7 +24,6 @@ playwright install chromium
 #    AZURE_OPENAI_API_VERSION=2024-12-01-preview
 
 # 3. Run the REPL
-cd 15-browser-use
 python browser_agent_repl.py
 ```
 
